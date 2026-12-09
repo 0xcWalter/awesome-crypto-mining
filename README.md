@@ -125,6 +125,7 @@ New to mining, or evaluating whether a machine pays for itself before you buy it
 
 ### GPU Miners
 
+- **[88hash](https://github.com/dot88hash)** — Open-source MIT CUDA 12 / Rust NVIDIA miner suite (`pearl88`, `pearl88-fp8`, `qtc88`, `nock88`, `kh88`, `fdcx88`) for Pearl, Quantus, Nockchain, QUBIQOIN/Genoryn and FDCX with `1.00x` hashrate reporting, HiveOS packages and live `--fee-audit` verification (`0.88%` fee; `1.88%` for FDCX) ([benchmarks](https://dot88hash.github.io/)).
 - **[BzMiner](https://github.com/bzminer/bzminer)** — Multi-platform GPU miner with dual mining and a built-in HTTP monitoring endpoint.
 - **[ccminer](https://github.com/tpruvot/ccminer)** — Open-source CUDA miner, still the base for many niche algorithm forks.
 - **[GMiner](https://github.com/develsoftware/GMinerRelease)** — Long-maintained NVIDIA/AMD miner with broad Equihash, Autolykos and Ethash coverage.
@@ -141,6 +142,7 @@ New to mining, or evaluating whether a machine pays for itself before you buy it
 
 - **[Awesome Miner](https://awesomeminer.com/)** — Windows-based management for large mixed fleets of GPU rigs and ASICs, with rules-based profit switching.
 - **[Easy Block Finder 4000 (EBF4000)](https://github.com/easyblockfinder/easy-block-finder-4000)** — Free, open-source Windows GUI for solo mining BTC/BCH (native OpenCL), XMR (managed XMRig) and RVN/ERG (managed Rigel, NVIDIA), with idle-aware throttling and a temperature guard.
+- **[idle88](https://github.com/dot88hash/idle88)** — Open-source (MIT/Apache-2.0) preemptive inter-inference GPU miner supervisor and zero-copy SSE reverse proxy for Ollama, vLLM, llama.cpp and SGLang; mines idle windows between LLM requests without evicting loaded models (`0.88%` auditable fee or `0.00%` via `--features no-fee`).
 - **[NexusSwitch](https://github.com/MrM002/NexusSwitch)** — Open-source Python profit switcher for XMRig, lolMiner, Rigel, SRBMiner-Multi and T-Rex using key-less WhatToMine/CoinGecko data, with anti-spike filtering, a live terminal dashboard and a self-hosted Telegram bot.
 - **[NiceHash Miner](https://github.com/nicehash/NiceHashMiner)** — Open-source benchmarking and switching front-end for the NiceHash hashrate marketplace.
 - **[UG-Miner](https://github.com/UselessGuru/UG-Miner)** — Open-source PowerShell profit switcher supporting many miners, pools and algorithms.
