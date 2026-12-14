@@ -592,6 +592,10 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 - **[MiningPoolStats TLS](https://miningpoolstats.stream/telestai)** — Pool listing.
 - **[BackPoW Telestai](https://backpow.com/Telestai)** — Meraki GPU mining calculator and network metrics.
 
+#### Blazar Bot Chain (BBC)
+
+- **[Blazar Bot Chain](https://github.com/cannergtfo-commits/blazar-bot-chain)** — Official open-source Rust node and ProgPoW-variant miner (CPU, CUDA, OpenCL; Windows and Linux) for a post-quantum (ML-DSA) fair-launch chain, in beta mainnet since 2026-12-14 with no pre-mine and no external audit yet. A CPU miner can be set up in about a minute, but at current difficulty CPU mining earns very slowly; a GPU is the practical option ([release](https://github.com/cannergtfo-commits/blazar-bot-chain/releases/tag/v0.1.0-beta.1)).
+
 ---
 
 ## Research, News & Community
