@@ -133,6 +133,7 @@ New to mining, or evaluating whether a machine pays for itself before you buy it
 - **[nanominer](https://github.com/nanopool/nanominer)** — Multi-algorithm miner with a straightforward configuration format and watchdog.
 - **[OneZeroMiner](https://github.com/OneZeroMiner/onezerominer)** — Specialised NVIDIA client for DynexSolve, XelisHashV3 and newer compute-oriented algorithms.
 - **[Rigel](https://github.com/rigelminer/rigel)** — Fast NVIDIA miner focused on dual/triple mining across Nexa, Alephium, Iron Fish, KawPow and Karlsen ([releases](https://github.com/rigelminer/rigel/releases)).
+- **[RellikRig](https://github.com/RellikRig/RellikRig)** — Closed-source NVIDIA GPU miner, free to download, for Pearl (PRL) with optional NOCK merge mining (beta), Quantus (QTC) and NEB (GPU and CPU), on GeForce RTX 20/30/40/50 series; desktop GUI and web dashboard with per-GPU Auto Tune and a headless Linux build ([site](https://rellik.dev), [releases](https://github.com/RellikRig/RellikRig/releases)).
 - **[T-Rex](https://github.com/trexminer/T-Rex)** — NVIDIA miner with a strong KawPow/Octopus track record and an active release feed.
 - **[TeamRedMiner](https://github.com/todxx/teamredminer)** — AMD-only miner with hand-optimised kernels for KawPow, Autolykos2 and FiroPow.
 - **[WildRig Multi](https://github.com/andru-kun/wildrig-multi)** — Broad coverage of legacy and exotic GPU algorithms that other miners have dropped.
