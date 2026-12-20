@@ -596,6 +596,12 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 
 - **[Blazar Bot Chain](https://github.com/cannergtfo-commits/blazar-bot-chain)** — Open-source Rust node and ProgPoW-variant CPU/GPU miner for a post-quantum (ML-DSA) PoW chain; beta mainnet, no pre-mine, no external audit.
 
+#### BitVault (BVT)
+
+- **[BitVault Node](https://github.com/bitvault-developers/bitvault-node)** — Open-source C++ full node (Bitcoin Core codebase) for a multi-algorithm UTXO chain with eleven PoW algorithms in consensus, including SHA-256d, Scrypt, Groestl, Skein, Qubit, Equihash, RandomX and kHeavyHash; no ICO or presale, and 90% of each block reward goes to fixed project addresses by consensus.
+- **[BitVault Explorer](https://l1.bitvault.club/)** — Block explorer showing the mining algorithm of every block, with a free Esplora-compatible API.
+- **[BitVault Pool](https://bitvaultpool.com/)** — The project's own pool for SHA-256d, Skein, Qubit and Myriad-Groestl: PPLNS and solo, 1% fee, no registration, public stats API.
+
 ---
 
 ## Research, News & Community
