@@ -597,6 +597,11 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 
 - **[Blazar Bot Chain](https://github.com/cannergtfo-commits/blazar-bot-chain)** — Open-source Rust node and ProgPoW-variant CPU/GPU miner for a post-quantum (ML-DSA) PoW chain; beta mainnet, no pre-mine, no external audit.
 
+#### Veinium (VNM)
+
+- **[Veinium](https://github.com/veinium/veinium)** — Open-source Go node and wallet for a multi-algorithm chain merged-mined (AuxPoW) with SHA-256d, Scrypt, KawPow, X11 and Groestl parents, each algorithm with its own LWMA difficulty; fair launch set in consensus for 2 January 2027, no premine, public testnet running ([project site](https://veinium.org/)).
+- **[Veinium Testnet Explorer](https://testnet-explorer.veinium.org/)** — Official explorer with per-algorithm difficulty, auto-balanced rewards and the parent-chain reorg registry.
+
 ---
 
 ## Research, News & Community
