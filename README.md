@@ -611,6 +611,7 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 - **[Open Source Miners United Wiki](https://osmu.wiki/)** — Community knowledge base for miner configuration and troubleshooting.
 - **[BitcoinTalk Mining Board](https://bitcointalk.org/index.php?board=14.0)** — The oldest continuously active mining forum, still where hardware faults and firmware issues surface first.
 - **[Stratum V2 Protocol](https://stratumprotocol.org/)** — Specification, rationale and implementation status for the modern stratum protocol.
+- **[Mooncatcher Wire](https://www.mooncatcherwire.com/)** — Free live crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, trading Signals, and a no-key MCP server.
 
 ---
 
