@@ -189,6 +189,7 @@ Run your own infrastructure instead of trusting someone else's.
 
 ### PPLNS, PPS & Multi-Coin Pools
 
+- **[Aether Pool](https://pool.aethchain.org/)** — Scrypt pool that merge-mines Aether (AETH) alongside Litecoin: PPLNS on port 3333 and solo on port 3334, 1% fee, no registration, worker name is an Aether address plus a worker label, with a public stats API.
 - **[AntPool](https://www.antpool.com/)** — Large multi-coin pool with global stratum nodes and merged mining support.
 - **[Braiins Pool](https://braiins.com/pool)** — Long-running Bitcoin pool (formerly Slush Pool) and an early Stratum V2 deployment.
 - **[F2Pool](https://www.f2pool.com/)** — One of the oldest pools, covering BTC, LTC, DOGE, ZEC, HNS, KAS and dozens more.
