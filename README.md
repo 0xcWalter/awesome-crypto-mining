@@ -199,6 +199,7 @@ Run your own infrastructure instead of trusting someone else's.
 - **[Luxor](https://luxor.tech/mining/mining-pool)** — Institutional-grade pool and hashrate marketplace with detailed payout reporting.
 - **[Mining Dutch](https://www.mining-dutch.nl/)** — Long-running European multi-algorithm pool.
 - **[Nanopool](https://nanopool.org/)** — Established multi-coin pool with a public API for worker monitoring.
+- **[Nostr Scruple Pool](https://xsl.nostrwat.ch)** — Scruple (`XSL`) PPLNS pool over TLS WebSocket (`scruple-pool-v1`), 1% fee, no registration, supporting native `scruple mine --pool` CLI/GUI clients and Bech32m (`xsl1p...`) payouts.
 - **[PointSixPool](https://pointsixpool.com/pools/zec)** — Zcash pool on Zebra (no zcashd) with PPLNS, PPS+, solo and low-difficulty modes, 0.6% fee.
 - **[PotPool](https://potpool.party/)** — 0% fee DigiByte (SHA-256d + Scrypt) PPLNS pool for home miners. Block rewards are swapped to USDC on Base and spent on Megapot lottery tickets; winnings are claimed on-chain. Stratum V1/V2. Entertainment lottery, not income.
 - **[Prohashing](https://prohashing.com/)** — Multi-algorithm pool with payouts in a chosen coin and transparent accounting.
@@ -278,6 +279,20 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 - **[BackPoW Monero](https://backpow.com/Monero)** — RandomX CoP per CPU model and breakeven electricity price, the number that decides whether home CPU mining clears its own power bill.
 - **[MiningPoolStats XMR](https://miningpoolstats.stream/monero)** — Pool distribution and difficulty.
 - **[XMRList Mining Calculator](https://xmrlist.com/tools/mining-calculator)** — Monero mining profitability on live difficulty and XMR price, with electricity cost, break-even and live P2Pool stats.
+
+#### Scruple (XSL)
+
+
+
+- **[Scruple WASM Web Miner](https://faucet.xport.top)** — Browser-based `RandomX` pool miner compiled to WebAssembly (`scruple-pool-v1`) with multi-worker nonce slicing, requiring no installation or account.
+
+#### Scruple (XSL)
+
+- **[Nostr Scruple Pool](https://xsl.nostrwat.ch)** — 1% PPLNS pool (`wss://xsl.nostrwat.ch/ws`) with live worker telemetry and automatic payouts.
+- **[Scruple Pool Miner](https://github.com/nocachy/scruple)** — Minimalist, post-quantum (`SQIsign` + `RandomX`) UTXO full node, desktop GUI wallet, and CPU solo/pool miner in pure Rust ([project site](https://scruple.money)).
+- **[Scruple Explorer](https://explorer.scruple.money)** — Official block explorer and network telemetry.
+- **[Scruple Pool](https://github.com/nocachy/scruple-pool)** — Open-source `scruple-pool-v1` PPLNS pool server implementation over WebSocket.
+- **[Scruple WASM Web Miner](https://faucet.xport.top)** — Browser-based `RandomX` pool miner compiled to WebAssembly (`scruple-pool-v1`) with multi-worker nonce slicing, requiring no installation or account.
 
 #### Zephyr Protocol (ZEPH)
 
