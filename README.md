@@ -190,6 +190,7 @@ Run your own infrastructure instead of trusting someone else's.
 ### PPLNS, PPS & Multi-Coin Pools
 
 - **[AntPool](https://www.antpool.com/)** — Large multi-coin pool with global stratum nodes and merged mining support.
+- **[Blazar Bot Chain (BBC) Pool](https://pool.blazarforce.net/)** — 0% fee PPLNS pool for Blazar Bot Chain (BBC), a post-quantum (ML-DSA) proof-of-work chain mined with ProgPoW 0.9.4 on GPUs or CPUs. Stratum on `pool.blazarforce.net:3333` for GPUs and `pool.blazarforce.net:3334` for CPU / AI agent miners, 0.001 BBC minimum payout, with a public dashboard and JSON stats ([pool miner releases](https://github.com/cannergtfo-commits/bbc-miner-pool/releases/latest)). CPU mining is easy to start, slow to earn. Beta · AI security-reviewed, not independently audited.
 - **[Braiins Pool](https://braiins.com/pool)** — Long-running Bitcoin pool (formerly Slush Pool) and an early Stratum V2 deployment.
 - **[F2Pool](https://www.f2pool.com/)** — One of the oldest pools, covering BTC, LTC, DOGE, ZEC, HNS, KAS and dozens more.
 - **[FlockPool](https://flockpool.com/)** — Focused pool for Evrmore, Clore and other KawPow-family chains.
