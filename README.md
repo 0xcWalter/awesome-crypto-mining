@@ -280,6 +280,13 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 - **[MiningPoolStats XMR](https://miningpoolstats.stream/monero)** — Pool distribution and difficulty.
 - **[XMRList Mining Calculator](https://xmrlist.com/tools/mining-calculator)** — Monero mining profitability on live difficulty and XMR price, with electricity cost, break-even and live P2Pool stats.
 
+#### Scruple (XSL)
+
+- **[Scruple](https://github.com/scruple-money/scruple)** — Open-source Rust full node, desktop wallet and RandomX CPU miner for a new chain with post-quantum (SQIsign) signatures; fixed 1 XSL block reward, no premine ([project site](https://scruple.money/)).
+- **[Scruple Explorer](https://explorer.scruple.money/)** — Official block explorer with network statistics.
+- **[Nostr Scruple Pool](https://xsl.nostrwat.ch/)** — Small community PPLNS pool with a 1% fee and no registration.
+- **[Scruple Pools](https://pools.scruple.money/)** — Official dashboard comparing pools by hashrate share, with a public JSON API.
+
 #### Zephyr Protocol (ZEPH)
 
 - **[Zephyr Node](https://github.com/ZephyrProtocol/zephyr)** — Core daemon and GUI wallet ([project site](https://zephyrprotocol.com/)).
