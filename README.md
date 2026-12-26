@@ -298,10 +298,10 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 
 #### Block Zero (BLOZ)
 
-- **[Block Zero Core](https://github.com/Rexemre/blockzero-core)** — MIT-licensed Bitcoin Core fork with RandomX proof-of-work, 50 BLOZ block reward, 21,000,000 max supply and no premine ([project site](https://bloz.org/)).
+- **[Block Zero Core](https://github.com/Rexemre/blockzero-core)** — MIT-licensed Bitcoin Core fork with RandomX proof-of-work; no premine, but at least 10% of each block reward (20% by default) goes to a project development fund ([project site](https://bloz.org/)).
 - **[Block Zero Explorer](https://explorer.bloz.org/)** — Official mainnet block explorer.
-- **[Block Zero Wallet](https://bloz.org/wallet/)** — Windows, Linux and macOS wallet with built-in CPU mining (Mining tab, Start); no separate miner or pool needed.
-- **[Block Zero GPU Mining Guide](https://bloz.org/gpu-mining/)** — Non-custodial setup guide and profitability calculator for mining BLOZ.
+- **[Block Zero Wallet](https://bloz.org/wallet/)** — Windows, Linux and macOS wallet with built-in CPU mining through the official pool.
+- **[Block Zero Pool](https://pool.bloz.org/)** — Official PPLNS pool for XMRig (rx/blockzero) with a 0% pool fee.
 
 #### Verus (VRSC)
 
