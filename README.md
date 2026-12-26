@@ -611,6 +611,8 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 #### Blazar Bot Chain (BBC)
 
 - **[Blazar Bot Chain](https://github.com/cannergtfo-commits/blazar-bot-chain)** — Open-source Rust node and ProgPoW-variant CPU/GPU miner for a post-quantum (ML-DSA) PoW chain; beta mainnet, no pre-mine, no external audit.
+- **[BBC Explorer](https://explorer.blazarforce.net/)** — Official block explorer.
+- **[BBC Pool](https://pool.blazarforce.net/)** — Official PPLNS pool with a 0% fee, separate GPU and CPU stratum ports and a public JSON API; beta ([open-source server and miner](https://github.com/cannergtfo-commits/bbc-miner-pool)).
 
 #### Veinium (VNM)
 
