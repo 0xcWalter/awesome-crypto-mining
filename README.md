@@ -297,6 +297,13 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 - **[MiningPoolStats SAL](https://miningpoolstats.stream/salvium)** — Pool and hashrate overview.
 - **[BackPoW Salvium](https://backpow.com/Salvium)** — CPU mining economics for a young RandomX-family chain.
 
+#### Block Zero (BLOZ)
+
+- **[Block Zero Core](https://github.com/Rexemre/blockzero-core)** — MIT-licensed Bitcoin Core fork with RandomX proof-of-work; no premine, but at least 10% of each block reward (20% by default) goes to a project development fund ([project site](https://bloz.org/)).
+- **[Block Zero Explorer](https://explorer.bloz.org/)** — Official mainnet block explorer.
+- **[Block Zero Wallet](https://bloz.org/wallet/)** — Windows, Linux and macOS wallet with built-in CPU mining through the official pool.
+- **[Block Zero Pool](https://pool.bloz.org/)** — Official PPLNS pool for XMRig (rx/blockzero) with a 0% pool fee.
+
 #### Verus (VRSC)
 
 - **[VerusCoin](https://github.com/VerusCoin/VerusCoin)** — Node, wallet and VerusHash implementation ([project site](https://verus.io/)).
