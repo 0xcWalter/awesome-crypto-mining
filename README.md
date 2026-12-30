@@ -328,6 +328,14 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 - **[xmrig-zecnero](https://gitlab.com/zecnero/xmrig-zecnero)** — XMRig build for the rx/zecnero algorithm; the [mining guide](https://zecnero.org/mine) covers a one-command pool or solo setup.
 - **[Zecnero Pool](https://pool.zecnero.org/)** — Official PPLNS pool with TLS stratum and a public stats API.
 
+#### MintMe Coin (MINTME)
+
+- **[core-geth (MintMe)](https://github.com/mintme-com/core-geth)** — Go full node for the EVM-compatible MintMe chain (chain id 24734, formerly Webchain), mined with a custom Lyra2 variant made for CPUs ([project site](https://www.mintme.com/coin)).
+- **[MintMe Explorer](https://www.mintme.com/explorer/)** — Official block explorer.
+- **[MintMe Web Wallet](https://www.mintme.com/web-wallet/)** — Official browser wallet; [desktop builds](https://github.com/mintme-com/wallet/releases) are available for Windows, macOS and Linux.
+- **[MintMe Mining Guide](https://www.mintme.com/coin/start)** — Setup steps for the open-source [webchain-miner](https://github.com/mintme-com/miner), an XMRig-based CPU miner for Windows, Linux and Android.
+- **[MintMe Pool](https://www.mintme.com/pool/)** — Official pool with per-wallet miner statistics and payment history.
+
 ### kHeavyHash & BlockDAG
 
 #### Kaspa (KAS)
