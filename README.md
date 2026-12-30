@@ -71,6 +71,7 @@ New to mining, or evaluating whether a machine pays for itself before you buy it
 - **[minerstat](https://minerstat.com/coins)** — Coin, algorithm and [hardware](https://minerstat.com/hardware) reference database alongside profitability calculators.
 - **[MiningPoolStats](https://miningpoolstats.stream/)** — Real-time network hashrate distribution, pool listings and block explorer directory for all PoW coins.
 - **[NiceHash Profitability Calculator](https://www.nicehash.com/profitability-calculator)** — Hashrate marketplace pricing per algorithm, a useful proxy for the rental cost of attacking or renting into a small chain.
+- **[QNova Network API](https://qnova.app/api/network)** — JSON snapshot of QNova V2 block height, tip hash and observation time for CPU miners checking a local full node against the reported chain tip.
 - **[SoloChance](https://solochance.com/)** — Simple solo lottery odds calculator for small SHA-256 machines.
 - **[Timechain Calendar](https://timechaincalendar.com/)** — Bitcoin block height, halving countdown and epoch data presented as a calendar.
 - **[WhatToMine](https://whattomine.com/)** — Multi-GPU and multi-ASIC profitability and algorithm switching calculator.
