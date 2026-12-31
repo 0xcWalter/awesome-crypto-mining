@@ -119,6 +119,7 @@ New to mining, or evaluating whether a machine pays for itself before you buy it
 
 - **[cpuminer (pooler)](https://github.com/pooler/cpuminer)** — Minimal, auditable Scrypt and SHA-256 CPU reference miner.
 - **[cpuminer-opt](https://github.com/JayDDee/cpuminer-opt)** — Optimised multi-algorithm CPU miner with hand-tuned SIMD paths for dozens of hash functions.
+- **[SoloMiner](https://github.com/thesolominer/SoloMiner)** — Open-source Android solo Bitcoin miner that hashes with the phone's ARMv8 SHA-256 instructions over Stratum and refuses any job whose coinbase does not pay the user's own address.
 - **[SRBMiner-Multi](https://github.com/doktor83/SRBMiner-Multi)** — CPU and AMD/NVIDIA/Intel GPU miner covering one of the widest algorithm ranges available ([releases](https://github.com/doktor83/SRBMiner-Multi/releases)).
 - **[XMRig](https://github.com/xmrig/xmrig)** — The reference RandomX miner, with MSR mods, huge pages automation and [documentation](https://xmrig.com/docs/miner) that doubles as a tuning guide.
 - **[XMRig MoneroOcean fork](https://github.com/MoneroOcean/xmrig)** — XMRig build with automatic algorithm switching for multi-algo CPU pools.
