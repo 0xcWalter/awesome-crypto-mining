@@ -330,11 +330,11 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 
 #### MintMe Coin (MINTME)
 
-- **[core-geth (MintMe)](https://github.com/mintme-com/core-geth)** — Go full node for the EVM-compatible MintMe chain (chain id 24734, formerly Webchain), mined with a custom Lyra2 variant made for CPUs ([project site](https://www.mintme.com/coin)).
+- **[core-geth (MintMe)](https://github.com/mintme-com/core-geth)** — Go full node for the EVM-compatible MintMe chain (formerly Webchain), mined with a custom CPU-oriented Lyra2 variant; 20% premine ([project site](https://www.mintme.com/coin)).
 - **[MintMe Explorer](https://www.mintme.com/explorer/)** — Official block explorer.
-- **[MintMe Web Wallet](https://www.mintme.com/web-wallet/)** — Official browser wallet; [desktop builds](https://github.com/mintme-com/wallet/releases) are available for Windows, macOS and Linux.
-- **[MintMe Mining Guide](https://www.mintme.com/coin/start)** — Setup steps for the open-source [webchain-miner](https://github.com/mintme-com/miner), an XMRig-based CPU miner for Windows, Linux and Android.
-- **[MintMe Pool](https://www.mintme.com/pool/)** — Official pool with per-wallet miner statistics and payment history.
+- **[MintMe Web Wallet](https://www.mintme.com/web-wallet/)** — Official browser wallet, with older [desktop builds](https://github.com/mintme-com/wallet/releases) for Windows, macOS and Linux.
+- **[webchain-miner](https://github.com/mintme-com/miner)** — Open-source XMRig-based CPU miner for Windows, Linux and Android; last release in 2019, 5% default developer donation that can be set to 0 ([mining guide](https://www.mintme.com/coin/start)).
+- **[MintMe Pool](https://www.mintme.com/pool/)** — Official PROP pool with a 20% fee, per-wallet miner statistics and payment history.
 
 ### kHeavyHash & BlockDAG
 
