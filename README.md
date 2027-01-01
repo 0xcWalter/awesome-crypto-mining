@@ -220,6 +220,7 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 
 #### Bitcoin (BTC)
 
+- **[Bitcoin 2050](https://bitcoin2050.org/mining/)** — Full node in Rust that prepares block templates for miners (getblocktemplate) and announces new blocks over ZMQ; Docker image for amd64 and arm64, under 10 GB of disk once synced.
 - **[Bitcoin Core](https://bitcoincore.org/)** — Reference full node and wallet; running one is the prerequisite for template-level control over what you mine.
 - **[Mempool.space](https://mempool.space/)** — Block explorer, fee market and mining dashboard with pool share, reward and difficulty adjustment data.
 - **[Bitnodes](https://bitnodes.io/)** — Reachable node census and network topology snapshot.
