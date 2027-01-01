@@ -339,10 +339,10 @@ Chains are grouped by the algorithm they actually use, because that is what dete
 - **[Kaspa Explorer](https://explorer.kaspa.org/)** — Official BlockDAG explorer.
 - **[kas.fyi](https://kas.fyi/)** — Alternative explorer with richer address, token and network analytics.
 - **[Kaspium](https://kaspium.io/)** — Non-custodial mobile and desktop wallet.
-- **[ChainChime](https://chainchime.com/)** — Free Telegram bot that messages you when a pool payout reaches your Kaspa address or when KAS leaves it; watch-only, up to 5 addresses per chat.
 - **[Rigel](https://github.com/rigelminer/rigel)** and **[lolMiner](https://github.com/Lolliedieb/lolMiner-releases)** — GPU miners for kHeavyHash, still relevant for testing even though ASICs dominate.
 - **[Kaspa HeroMiners](https://kaspa.herominers.com/)**, **[2Miners KAS](https://2miners.com/kas-mining-pool)** (with a [solo tier](https://2miners.com/solo-kas-mining-pool)), **[Kaspa-Pool](https://kaspa-pool.org/)**, **[ACC-Pool](https://acc-pool.pw/)**, **[Katpool](https://katpool.com/)** — Active pool options across fee models.
 - **[BackPoW Kaspa](https://backpow.com/Kaspa)** — kHeavyHash CoP per ASIC model and solo block odds, which at 10 blocks per second (100 ms block time) is one of the few places solo mining is statistically meaningful for small machines.
+- **[ChainChime](https://chainchime.com/)** — Free Telegram bot that sends an alert when KAS reaches or leaves a watched address, including pool payouts; public address only, up to 5 per chat.
 - **[MiningPoolStats KAS](https://miningpoolstats.stream/kaspa)** — Pool distribution and difficulty.
 
 #### Karlsen (KLS)
